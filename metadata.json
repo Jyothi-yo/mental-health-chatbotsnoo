@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SerenityMind - Mental Health Companion",
+  "description": "An empathetic AI-powered chatbot designed to provide supportive, non-judgmental mental health guidance and well-being assessments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
